@@ -1,0 +1,28 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.playwright-mcp/
+tmp/
+
+# Local/private artifacts
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.log
+*.jsonl
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.html
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+
+# Local worker/browser state
+.agent/
